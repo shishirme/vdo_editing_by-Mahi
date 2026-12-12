@@ -37,7 +37,7 @@ skill"* and it remembers).
 
 1. **Get Claude Code** (the Claude desktop app, code tab). You need a **paid** Claude plan. Video editing uses many
    tokens, so start with a short clip.
-2. **Get this folder:** `git clone https://github.com/YOUR-USERNAME/claude-video-editing-by-mohi.git`
+2. **Get this folder:** `git clone https://github.com/shishirme/vdo_editing_by-Mahi.git`
    (or *Code → Download ZIP*), then open the folder in Claude Code: **Local**, this folder, **Permissions: Auto**,
    newest model.
 3. **Say:** `Set up this studio.` Claude installs and checks everything itself (about 20 to 40 minutes, mostly
